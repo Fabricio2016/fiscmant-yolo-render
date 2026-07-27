@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: fiscmant-yolo-fallback
+    env: docker
+    plan: free
+    healthCheckPath: /
+    dockerfilePath: ./Dockerfile
